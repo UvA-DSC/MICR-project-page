@@ -12,6 +12,8 @@ toc: true
 We will discuss our recommendations and possible actions at institutional and national levels.<br>
 **Who is it for?** Colleagues in management or leadership roles with responsibility for strategic decisions, policy or finances relating to RDM infrastructure.
 
+{{< icon "pencil-alt" >}} **[Sign up here]([https://forms.office.com/YOUR-FORM-LINK](https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=zcrxoIxhA0S5RXb7PWh05YmKIJHLUEdHqxm-TocRrvRURFdIRTRMWlZQMkQzQkcyR0RRODVQWUkzNC4u))**<br>
+
 ## Past Events 
 
 {{< icon "calendar" >}} **Webinar 1: Findings and feedback** <br>
