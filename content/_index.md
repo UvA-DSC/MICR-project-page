@@ -19,4 +19,5 @@ infrastructures contextualized with use-cases of the research life cycle to iden
   {{< card link="https://zenodo.org/records/11220690" title="Pre Proposal" icon="document-text" >}}
   {{< card link="https://zenodo.org/records/15262096" title="Full Proposal" icon="document-text" >}}
   {{< card link="documents/DMP_MICR_v1.0.pdf" title="Data Management Plan (DMP)" icon="document-text">}}
+  {{< card link="documents/20261118_webinar-1_MICR_website.pdf" title="Slides webinar 1: Validation & Feedback session" icon="document-text" >}}
 {{< /cards >}}
