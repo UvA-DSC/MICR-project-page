@@ -24,8 +24,8 @@ menu:
     - name: Work Packages & Alignment
       pageRef: /work-packages-alignment/
       weight: 2
-    - name: Work Packages & Alignment
-      pageRef: /work-packages-alignment/
+    - name: Team
+      pageRef: /team/
       weight: 3
     - name: Advisory Group
       pageRef: /advisoryboard/
